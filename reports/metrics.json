@@ -1,0 +1,723 @@
+{
+  "generated_at": "2026-12-03 18:07:42",
+  "workload": {
+    "seed": 20261203,
+    "n_keys": 48,
+    "per_key": 48,
+    "events": 2304,
+    "partitions": 8,
+    "prefetch": 8,
+    "fail_before": 8,
+    "fail_after": 8,
+    "late_ack": 24,
+    "crash_after": "batch-start crash at batch 81 (handler-point 641, ~28%)"
+  },
+  "results": [
+    {
+      "strategy": "drain",
+      "label": "rep0",
+      "workdir": "var/bench/50b19568-drain-rep0",
+      "ok": true,
+      "error": null,
+      "config": {
+        "seed": 20261203,
+        "n_keys": 48,
+        "per_key": 48,
+        "events": 2304,
+        "partitions": 8,
+        "prefetch": 8,
+        "producer_shards": 4,
+        "trigger_fraction": 0.25
+      },
+      "metrics": {
+        "event_counts": {
+          "consumer_start": 2,
+          "produce": 2304,
+          "lease": 2312,
+          "business_handle": 2304,
+          "ack": 2304,
+          "producer_retry": 16,
+          "produce_dedup": 8,
+          "migration_trigger": 1,
+          "migration_start": 1,
+          "drain_freeze": 1,
+          "migration_done": 1,
+          "consumer_crash": 1,
+          "failover_start": 1,
+          "takeover": 1,
+          "consumer_takeover": 1
+        },
+        "produce_wait_calls": 4,
+        "produce_wait_total_ms": 21437.361,
+        "produce_wait_max_ms": 5368.679,
+        "key_gate_count": 0,
+        "key_gate_wait_total_ms": 0,
+        "key_gate_wait_max_ms": 0.0,
+        "key_gate_wait_p95_ms": 0.0
+      },
+      "timeline_ms": {
+        "scenario_wall_ms": 36273.66,
+        "producer_phase_wall_ms": 18382.42,
+        "consume_phase_wall_ms": 36252.33,
+        "migration_trigger_t_ms": 2975.511,
+        "migration_start_t_ms": 2990.691,
+        "migration_done_t_ms": 8475.171,
+        "migration_wall_ms": 5484.48,
+        "drain_freeze_t_ms": 2994.285,
+        "crash_t_ms": 9640.499,
+        "takeover_t_ms": 9674.202,
+        "failover_reclaimed": 8,
+        "migration_status": "done",
+        "migration_phase": "done"
+      },
+      "faults": {
+        "producer_before_commit_failures": 8,
+        "producer_after_commit_failures": 8,
+        "late_ack_messages": 24,
+        "crash_after_handler": 641
+      },
+      "audit": {
+        "ok": true,
+        "produced_events": 2304,
+        "distinct_processed": 2304,
+        "handler_invocations": 2304,
+        "duplicate_processed": 0,
+        "missing_events": [],
+        "extra_events": [],
+        "order_violations": [],
+        "boundary_violations": [],
+        "sequence_gap_keys": [],
+        "keys_with_cross_boundary": 2
+      },
+      "reconcile": {
+        "ok": true,
+        "checks_failed": [],
+        "backlog": {
+          "legacy": {
+            "tail": 580,
+            "acked": 580,
+            "leased": 0,
+            "pending": 0,
+            "unacked": 0,
+            "cursor": 580,
+            "lag": 0
+          },
+          "p0": {
+            "tail": 240,
+            "acked": 240,
+            "leased": 0,
+            "pending": 0,
+            "unacked": 0,
+            "cursor": 240,
+            "lag": 0
+          },
+          "p1": {
+            "tail": 239,
+            "acked": 239,
+            "leased": 0,
+            "pending": 0,
+            "unacked": 0,
+            "cursor": 239,
+            "lag": 0
+          },
+          "p2": {
+            "tail": 192,
+            "acked": 192,
+            "leased": 0,
+            "pending": 0,
+            "unacked": 0,
+            "cursor": 192,
+            "lag": 0
+          },
+          "p3": {
+            "tail": 240,
+            "acked": 240,
+            "leased": 0,
+            "pending": 0,
+            "unacked": 0,
+            "cursor": 240,
+            "lag": 0
+          },
+          "p4": {
+            "tail": 192,
+            "acked": 192,
+            "leased": 0,
+            "pending": 0,
+            "unacked": 0,
+            "cursor": 192,
+            "lag": 0
+          },
+          "p5": {
+            "tail": 192,
+            "acked": 192,
+            "leased": 0,
+            "pending": 0,
+            "unacked": 0,
+            "cursor": 192,
+            "lag": 0
+          },
+          "p6": {
+            "tail": 237,
+            "acked": 237,
+            "leased": 0,
+            "pending": 0,
+            "unacked": 0,
+            "cursor": 237,
+            "lag": 0
+          },
+          "p7": {
+            "tail": 192,
+            "acked": 192,
+            "leased": 0,
+            "pending": 0,
+            "unacked": 0,
+            "cursor": 192,
+            "lag": 0
+          }
+        }
+      },
+      "delivery": {
+        "lease_total": 2312,
+        "redeliveries": 8,
+        "producer_retries": 16,
+        "produce_dedup_hits": 8,
+        "late_ack_stale_events": 0,
+        "handler_invocations": 2304,
+        "duplicate_processed": 0,
+        "consumer1_delivered": 640,
+        "consumer2_delivered": 1672,
+        "consumer_crashed": 1
+      }
+    },
+    {
+      "strategy": "keyseg",
+      "label": "rep0",
+      "workdir": "var/bench/50b19568-keyseg-rep0",
+      "ok": true,
+      "error": null,
+      "config": {
+        "seed": 20261203,
+        "n_keys": 48,
+        "per_key": 48,
+        "events": 2304,
+        "partitions": 8,
+        "prefetch": 8,
+        "producer_shards": 4,
+        "trigger_fraction": 0.25
+      },
+      "metrics": {
+        "event_counts": {
+          "consumer_start": 2,
+          "produce": 2304,
+          "lease": 2312,
+          "business_handle": 2304,
+          "ack": 2304,
+          "producer_retry": 16,
+          "produce_dedup": 8,
+          "migration_trigger": 1,
+          "migration_start": 1,
+          "key_seal": 48,
+          "key_open": 48,
+          "consumer_crash": 1,
+          "failover_start": 1,
+          "takeover": 1,
+          "consumer_takeover": 1,
+          "migration_done": 1
+        },
+        "produce_wait_calls": 0,
+        "produce_wait_total_ms": 0,
+        "produce_wait_max_ms": 0.0,
+        "key_gate_count": 48,
+        "key_gate_wait_total_ms": 129240.868,
+        "key_gate_wait_max_ms": 12098.731,
+        "key_gate_wait_p95_ms": 11976.129
+      },
+      "timeline_ms": {
+        "scenario_wall_ms": 37382.18,
+        "producer_phase_wall_ms": 14187.8,
+        "consume_phase_wall_ms": 37331.54,
+        "migration_trigger_t_ms": 3563.435,
+        "migration_start_t_ms": 3578.846,
+        "migration_done_t_ms": 16053.151,
+        "migration_wall_ms": 12474.31,
+        "drain_freeze_t_ms": null,
+        "crash_t_ms": 15968.441,
+        "takeover_t_ms": 15990.586,
+        "failover_reclaimed": 8,
+        "migration_status": "done",
+        "migration_phase": "done"
+      },
+      "faults": {
+        "producer_before_commit_failures": 8,
+        "producer_after_commit_failures": 8,
+        "late_ack_messages": 24,
+        "crash_after_handler": 641
+      },
+      "audit": {
+        "ok": true,
+        "produced_events": 2304,
+        "distinct_processed": 2304,
+        "handler_invocations": 2304,
+        "duplicate_processed": 0,
+        "missing_events": [],
+        "extra_events": [],
+        "order_violations": [],
+        "boundary_violations": [],
+        "sequence_gap_keys": [],
+        "keys_with_cross_boundary": 4
+      },
+      "reconcile": {
+        "ok": true,
+        "checks_failed": [],
+        "backlog": {
+          "legacy": {
+            "tail": 640,
+            "acked": 640,
+            "leased": 0,
+            "pending": 0,
+            "unacked": 0,
+            "cursor": 640,
+            "lag": 0
+          },
+          "p0": {
+            "tail": 240,
+            "acked": 240,
+            "leased": 0,
+            "pending": 0,
+            "unacked": 0,
+            "cursor": 240,
+            "lag": 0
+          },
+          "p1": {
+            "tail": 222,
+            "acked": 222,
+            "leased": 0,
+            "pending": 0,
+            "unacked": 0,
+            "cursor": 222,
+            "lag": 0
+          },
+          "p2": {
+            "tail": 192,
+            "acked": 192,
+            "leased": 0,
+            "pending": 0,
+            "unacked": 0,
+            "cursor": 192,
+            "lag": 0
+          },
+          "p3": {
+            "tail": 240,
+            "acked": 240,
+            "leased": 0,
+            "pending": 0,
+            "unacked": 0,
+            "cursor": 240,
+            "lag": 0
+          },
+          "p4": {
+            "tail": 178,
+            "acked": 178,
+            "leased": 0,
+            "pending": 0,
+            "unacked": 0,
+            "cursor": 178,
+            "lag": 0
+          },
+          "p5": {
+            "tail": 192,
+            "acked": 192,
+            "leased": 0,
+            "pending": 0,
+            "unacked": 0,
+            "cursor": 192,
+            "lag": 0
+          },
+          "p6": {
+            "tail": 222,
+            "acked": 222,
+            "leased": 0,
+            "pending": 0,
+            "unacked": 0,
+            "cursor": 222,
+            "lag": 0
+          },
+          "p7": {
+            "tail": 178,
+            "acked": 178,
+            "leased": 0,
+            "pending": 0,
+            "unacked": 0,
+            "cursor": 178,
+            "lag": 0
+          }
+        }
+      },
+      "delivery": {
+        "lease_total": 2312,
+        "redeliveries": 8,
+        "producer_retries": 16,
+        "produce_dedup_hits": 8,
+        "late_ack_stale_events": 0,
+        "handler_invocations": 2304,
+        "duplicate_processed": 0,
+        "consumer1_delivered": 645,
+        "consumer2_delivered": 1667,
+        "consumer_crashed": 1
+      }
+    },
+    {
+      "strategy": "drain",
+      "label": "rep1",
+      "workdir": "var/bench/50b19568-drain-rep1",
+      "ok": true,
+      "error": null,
+      "config": {
+        "seed": 20261203,
+        "n_keys": 48,
+        "per_key": 48,
+        "events": 2304,
+        "partitions": 8,
+        "prefetch": 8,
+        "producer_shards": 4,
+        "trigger_fraction": 0.25
+      },
+      "metrics": {
+        "event_counts": {
+          "consumer_start": 2,
+          "produce": 2304,
+          "lease": 2312,
+          "business_handle": 2304,
+          "ack": 2304,
+          "producer_retry": 16,
+          "produce_dedup": 8,
+          "migration_trigger": 1,
+          "migration_start": 1,
+          "drain_freeze": 1,
+          "migration_done": 1,
+          "consumer_crash": 1,
+          "failover_start": 1,
+          "takeover": 1,
+          "consumer_takeover": 1
+        },
+        "produce_wait_calls": 4,
+        "produce_wait_total_ms": 21359.387,
+        "produce_wait_max_ms": 5345.531,
+        "key_gate_count": 0,
+        "key_gate_wait_total_ms": 0,
+        "key_gate_wait_max_ms": 0.0,
+        "key_gate_wait_p95_ms": 0.0
+      },
+      "timeline_ms": {
+        "scenario_wall_ms": 35793.6,
+        "producer_phase_wall_ms": 18296.3,
+        "consume_phase_wall_ms": 35771.07,
+        "migration_trigger_t_ms": 3258.674,
+        "migration_start_t_ms": 3278.16,
+        "migration_done_t_ms": 8744.785,
+        "migration_wall_ms": 5466.62,
+        "drain_freeze_t_ms": 3283.001,
+        "crash_t_ms": 9973.137,
+        "takeover_t_ms": 10003.418,
+        "failover_reclaimed": 8,
+        "migration_status": "done",
+        "migration_phase": "done"
+      },
+      "faults": {
+        "producer_before_commit_failures": 8,
+        "producer_after_commit_failures": 8,
+        "late_ack_messages": 24,
+        "crash_after_handler": 641
+      },
+      "audit": {
+        "ok": true,
+        "produced_events": 2304,
+        "distinct_processed": 2304,
+        "handler_invocations": 2304,
+        "duplicate_processed": 0,
+        "missing_events": [],
+        "extra_events": [],
+        "order_violations": [],
+        "boundary_violations": [],
+        "sequence_gap_keys": [],
+        "keys_with_cross_boundary": 4
+      },
+      "reconcile": {
+        "ok": true,
+        "checks_failed": [],
+        "backlog": {
+          "legacy": {
+            "tail": 580,
+            "acked": 580,
+            "leased": 0,
+            "pending": 0,
+            "unacked": 0,
+            "cursor": 580,
+            "lag": 0
+          },
+          "p0": {
+            "tail": 242,
+            "acked": 242,
+            "leased": 0,
+            "pending": 0,
+            "unacked": 0,
+            "cursor": 242,
+            "lag": 0
+          },
+          "p1": {
+            "tail": 238,
+            "acked": 238,
+            "leased": 0,
+            "pending": 0,
+            "unacked": 0,
+            "cursor": 238,
+            "lag": 0
+          },
+          "p2": {
+            "tail": 192,
+            "acked": 192,
+            "leased": 0,
+            "pending": 0,
+            "unacked": 0,
+            "cursor": 192,
+            "lag": 0
+          },
+          "p3": {
+            "tail": 240,
+            "acked": 240,
+            "leased": 0,
+            "pending": 0,
+            "unacked": 0,
+            "cursor": 240,
+            "lag": 0
+          },
+          "p4": {
+            "tail": 191,
+            "acked": 191,
+            "leased": 0,
+            "pending": 0,
+            "unacked": 0,
+            "cursor": 191,
+            "lag": 0
+          },
+          "p5": {
+            "tail": 192,
+            "acked": 192,
+            "leased": 0,
+            "pending": 0,
+            "unacked": 0,
+            "cursor": 192,
+            "lag": 0
+          },
+          "p6": {
+            "tail": 237,
+            "acked": 237,
+            "leased": 0,
+            "pending": 0,
+            "unacked": 0,
+            "cursor": 237,
+            "lag": 0
+          },
+          "p7": {
+            "tail": 192,
+            "acked": 192,
+            "leased": 0,
+            "pending": 0,
+            "unacked": 0,
+            "cursor": 192,
+            "lag": 0
+          }
+        }
+      },
+      "delivery": {
+        "lease_total": 2312,
+        "redeliveries": 8,
+        "producer_retries": 16,
+        "produce_dedup_hits": 8,
+        "late_ack_stale_events": 0,
+        "handler_invocations": 2304,
+        "duplicate_processed": 0,
+        "consumer1_delivered": 640,
+        "consumer2_delivered": 1672,
+        "consumer_crashed": 1
+      }
+    },
+    {
+      "strategy": "keyseg",
+      "label": "rep1",
+      "workdir": "var/bench/50b19568-keyseg-rep1",
+      "ok": true,
+      "error": null,
+      "config": {
+        "seed": 20261203,
+        "n_keys": 48,
+        "per_key": 48,
+        "events": 2304,
+        "partitions": 8,
+        "prefetch": 8,
+        "producer_shards": 4,
+        "trigger_fraction": 0.25
+      },
+      "metrics": {
+        "event_counts": {
+          "consumer_start": 2,
+          "produce": 2304,
+          "lease": 2312,
+          "business_handle": 2304,
+          "ack": 2304,
+          "producer_retry": 16,
+          "produce_dedup": 8,
+          "migration_trigger": 1,
+          "migration_start": 1,
+          "key_seal": 48,
+          "key_open": 48,
+          "consumer_crash": 1,
+          "failover_start": 1,
+          "takeover": 1,
+          "consumer_takeover": 1,
+          "migration_done": 1
+        },
+        "produce_wait_calls": 0,
+        "produce_wait_total_ms": 0,
+        "produce_wait_max_ms": 0.0,
+        "key_gate_count": 48,
+        "key_gate_wait_total_ms": 126128.997,
+        "key_gate_wait_max_ms": 11808.837,
+        "key_gate_wait_p95_ms": 11703.599
+      },
+      "timeline_ms": {
+        "scenario_wall_ms": 36840.35,
+        "producer_phase_wall_ms": 13571.74,
+        "consume_phase_wall_ms": 36791.0,
+        "migration_trigger_t_ms": 3177.133,
+        "migration_start_t_ms": 3193.812,
+        "migration_done_t_ms": 15391.987,
+        "migration_wall_ms": 12198.17,
+        "drain_freeze_t_ms": null,
+        "crash_t_ms": 15310.592,
+        "takeover_t_ms": 15333.855,
+        "failover_reclaimed": 8,
+        "migration_status": "done",
+        "migration_phase": "done"
+      },
+      "faults": {
+        "producer_before_commit_failures": 8,
+        "producer_after_commit_failures": 8,
+        "late_ack_messages": 24,
+        "crash_after_handler": 641
+      },
+      "audit": {
+        "ok": true,
+        "produced_events": 2304,
+        "distinct_processed": 2304,
+        "handler_invocations": 2304,
+        "duplicate_processed": 0,
+        "missing_events": [],
+        "extra_events": [],
+        "order_violations": [],
+        "boundary_violations": [],
+        "sequence_gap_keys": [],
+        "keys_with_cross_boundary": 4
+      },
+      "reconcile": {
+        "ok": true,
+        "checks_failed": [],
+        "backlog": {
+          "legacy": {
+            "tail": 639,
+            "acked": 639,
+            "leased": 0,
+            "pending": 0,
+            "unacked": 0,
+            "cursor": 639,
+            "lag": 0
+          },
+          "p0": {
+            "tail": 240,
+            "acked": 240,
+            "leased": 0,
+            "pending": 0,
+            "unacked": 0,
+            "cursor": 240,
+            "lag": 0
+          },
+          "p1": {
+            "tail": 223,
+            "acked": 223,
+            "leased": 0,
+            "pending": 0,
+            "unacked": 0,
+            "cursor": 223,
+            "lag": 0
+          },
+          "p2": {
+            "tail": 192,
+            "acked": 192,
+            "leased": 0,
+            "pending": 0,
+            "unacked": 0,
+            "cursor": 192,
+            "lag": 0
+          },
+          "p3": {
+            "tail": 240,
+            "acked": 240,
+            "leased": 0,
+            "pending": 0,
+            "unacked": 0,
+            "cursor": 240,
+            "lag": 0
+          },
+          "p4": {
+            "tail": 178,
+            "acked": 178,
+            "leased": 0,
+            "pending": 0,
+            "unacked": 0,
+            "cursor": 178,
+            "lag": 0
+          },
+          "p5": {
+            "tail": 192,
+            "acked": 192,
+            "leased": 0,
+            "pending": 0,
+            "unacked": 0,
+            "cursor": 192,
+            "lag": 0
+          },
+          "p6": {
+            "tail": 223,
+            "acked": 223,
+            "leased": 0,
+            "pending": 0,
+            "unacked": 0,
+            "cursor": 223,
+            "lag": 0
+          },
+          "p7": {
+            "tail": 177,
+            "acked": 177,
+            "leased": 0,
+            "pending": 0,
+            "unacked": 0,
+            "cursor": 177,
+            "lag": 0
+          }
+        }
+      },
+      "delivery": {
+        "lease_total": 2312,
+        "redeliveries": 8,
+        "producer_retries": 16,
+        "produce_dedup_hits": 8,
+        "late_ack_stale_events": 0,
+        "handler_invocations": 2304,
+        "duplicate_processed": 0,
+        "consumer1_delivered": 645,
+        "consumer2_delivered": 1667,
+        "consumer_crashed": 1
+      }
+    }
+  ]
+}
